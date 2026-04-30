@@ -19,7 +19,7 @@ I enjoy building **AI-powered systems, full-stack applications, and intelligent 
 - 🤖 Interested in **AI system architecture**
 - 💡 Exploring **Machine Learning and AI automation**
 - 💬 Ask me about **React, JavaScript, SQL, Python**
-- 📫 Email: **parthivaaneesh@gmail.com**
+- 📫 Email: **parthiva.boggavarapu.s.144@kalvium.community**
 
 ---
 
